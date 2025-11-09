@@ -1,0 +1,6 @@
+ordem de inicialização do projeto:
+
+1) no bash digitar uv venv --python (a versão que quer)
+2) depois digitar source .venv/Scripts/activate (ativar venv)
+3) digitar uv init (inicializar proejto)
+4) uv add lib (add libs que serão usadas)
