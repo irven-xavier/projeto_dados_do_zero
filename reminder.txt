@@ -7,3 +7,10 @@ ordem de inicialização do projeto:
 5) criar pasta src ou app ou outro nome desejado
 6) criar um arquivo main.py na pasta app > app/main.py
 7) criar uma pasta pipeline
+
+
+### pipeline
+
+1) criar branch extract para operar as extrações
+2) fazer merge com a main
+3) criar branch transform para operar as transformações
