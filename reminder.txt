@@ -4,3 +4,6 @@ ordem de inicialização do projeto:
 2) depois digitar source .venv/Scripts/activate (ativar venv)
 3) digitar uv init (inicializar proejto)
 4) uv add lib (add libs que serão usadas)
+5) criar pasta src ou app ou outro nome desejado
+6) criar um arquivo main.py na pasta app > app/main.py
+7) criar uma pasta pipeline
